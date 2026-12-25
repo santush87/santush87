@@ -1,44 +1,32 @@
-<h1 align="center">Hi 👋, I'm Martin Aleksandrov</h1>
-<h3 align="center">A passionate Full-Stack Developer from Bulgaria</h3>
+# Hi, I'm Martin Aleksandrov 👋
 
-<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/santush87/assets/refs/heads/main/CodingImage.webp">
+**Java Backend Developer** · Bulgaria · [LinkedIn](https://www.linkedin.com/in/martin-aleksandrov87/) · [CV](https://santush87.github.io/Martin-Aleksandrov_CV/)
 
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=santush87&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" /> 
-</p>
+I build backend services for the online poker platform at **Playtech**. Previously, I used Java, Quarkus, and Angular to develop logistics software for **BMW**.
 
----
+Before moving into software development full-time, I wrote [trading robots for MetaTrader](https://github.com/santush87/MetaTrader4-Robots) to test strategies against historical market data.
 
-### 🌟 About Me
-- 💻 **Java Full-Stack Developer** specializing in scalable web applications.
-- 🌱 Skilled in **Java**, **Spring Boot**, **Angular**, **React**, and more.
-- 🌟 Passionate about **clean code**, **team collaboration**, and **problem-solving**.
-- 📫 Reach me at **martin.aleksandrov87@gmail.com**
+## Apps I'm building
 
----
+I use **Spring Boot** for the APIs and **React Native** with **Expo** for the mobile apps.
 
-### 🛠️ Languages and Tools:
-<p align="left"> 
-  <a href="https://www.java.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/></a>
-  <a href="https://spring.io/" target="_blank"><img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring Boot" width="40" height="40"/></a>
-  <a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/></a>
-  <a href="https://angular.io/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="Angular" width="40" height="40"/></a>
-  <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/></a>
-</p>
+- **Futboria** helps football fans compare teams and follow upcoming matches. The backend uses head-to-head results to estimate the chances of a home win, a draw, or an away win.
+- **Doctoro** lets patients find doctors and book appointments. The backend calculates available time slots from each doctor's schedule, appointment durations, and existing bookings.
 
----
+## Selected public projects
 
-### 📊 GitHub Stats:
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=santush87&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=santush87&show_icons=true&locale=en" alt="GitHub Stats" />
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=santush87&" alt="GitHub Streak" />
-</p>
+- **[Configuration Management Service](https://github.com/santush87/configuration_management_service)** — A central API for managing configuration across microservices. It publishes changes to Kafka, caches frequent lookups in Redis, and includes a Java client SDK.
+- **[EV Charging Station API](https://github.com/santush87/EV-ChargingStationAPI)** — A Spring Boot API that uses MySQL spatial queries to find charging stations within a specified radius.
 
----
+## Tech stack
 
-### 🤝 Connect with Me:
-<p align="left">
-  <a href="https://linkedin.com/in/martin-aleksandrov87/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-</p>
+![Java, Spring, PostgreSQL, Kafka, Redis, Docker, AWS, and React](https://skillicons.dev/icons?i=java,spring,postgres,kafka,redis,docker,aws,react)
+
+| Area | Technologies |
+| --- | --- |
+| Backend | Java, Spring Boot, Quarkus, Hibernate |
+| Data & messaging | PostgreSQL, MySQL, Redis, Apache Kafka |
+| Web & mobile | TypeScript, Angular, React, React Native, Expo |
+| Cloud & infrastructure | AWS, Docker, Terraform |
+| Testing | JUnit, Mockito, Testcontainers |
+| Build & CI | Gradle, Maven, GitHub Actions |
