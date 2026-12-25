@@ -1,10 +1,10 @@
 # Hi, I'm Martin Aleksandrov 👋
 
-**Java Backend Developer** · Bulgaria · [LinkedIn](https://www.linkedin.com/in/martin-aleksandrov87/) · [CV](https://santush87.github.io/Martin-Aleksandrov_CV/)
+**Java Backend Developer** · Sofia, Bulgaria · [Portfolio](https://santush87.github.io/Martin-Aleksandrov_CV/) · [CV (PDF)](https://santush87.github.io/Martin-Aleksandrov_CV/Martin-Aleksandrov-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/martin-aleksandrov87/)
 
-I build backend services for the online poker platform at **Playtech**. Previously, I used Java, Quarkus, and Angular to develop logistics software for **BMW**.
+At **Playtech**, I work on regulatory requirements for online poker and help move that logic from a Java monolith to Spring Boot microservices. I write integration tests for PostgreSQL and Kafka using Testcontainers.
 
-Before moving into software development full-time, I wrote [trading robots for MetaTrader](https://github.com/santush87/MetaTrader4-Robots) to test strategies against historical market data.
+Previously, at **AchalaSulzer**, I built Java and Quarkus APIs and Angular interfaces for **BMW**’s vehicle logistics software.
 
 ## Apps I'm building
 
