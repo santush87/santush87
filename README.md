@@ -18,6 +18,17 @@ I use **Spring Boot** for the APIs and **React Native** with **Expo** for the mo
 - **[Configuration Management Service](https://github.com/santush87/configuration_management_service)** — A central API for managing configuration across microservices. It publishes changes to Kafka, caches frequent lookups in Redis, and includes a Java client SDK.
 - **[EV Charging Station API](https://github.com/santush87/EV-ChargingStationAPI)** — A Spring Boot API that uses MySQL spatial queries to find charging stations within a specified radius.
 
+## Open source contributions
+
+I contribute to [OrillaCart](https://github.com/plamenbotev/orillacart), an e-commerce platform.
+
+- [Prevented duplicate manual orders](https://github.com/plamenbotev/orillacart/pull/1) by moving post-commit work outside the database retry loop. Added regression tests for retries and unavailable shipping options.
+- [Preserved payment and account setup links](https://github.com/plamenbotev/orillacart/pull/3) in customer emails when a missing image or an empty button label would otherwise hide them.
+
+## AI-assisted development
+
+I build coding agents and use Codex, Claude Code and Cursor in my day-to-day work. I also work with SpecFlow and am developing my own AI-assisted SDLC that connects specifications, acceptance tests, implementation and code review.
+
 ## Tech stack
 
 ![Java, Spring, PostgreSQL, Kafka, Redis, Docker, AWS, and React](https://skillicons.dev/icons?i=java,spring,postgres,kafka,redis,docker,aws,react)
