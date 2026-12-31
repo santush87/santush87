@@ -8,7 +8,7 @@ Previously, I built Java and Quarkus APIs and Angular interfaces for vehicle log
 
 ## Backend projects
 
-### [Configuration Management Service](https://github.com/santush87/configuration_management_service/tree/7d8e6530f1ea939b293dda792d9d6250dc76373b)
+### [Configuration Management Service](https://github.com/santush87/configuration_management_service)
 
 I built a Java 25 API with Spring Boot 4 and a standalone Java SDK for managing settings across environments. The API uses JWT authentication, role-based access control and ETags for optimistic concurrency.
 
@@ -16,7 +16,7 @@ A PostgreSQL transactional outbox lets the service retry publication after Kafka
 
 [Architecture decisions](https://github.com/santush87/configuration_management_service/tree/7d8e6530f1ea939b293dda792d9d6250dc76373b/docs/adr) · [Recovery tests](https://github.com/santush87/configuration_management_service/blob/7d8e6530f1ea939b293dda792d9d6250dc76373b/src/test/java/com/martin/aleksandrov/configuration_management_service/OutboxTest.java#L56-L132) · [Java SDK](https://github.com/santush87/configuration_management_service/blob/7d8e6530f1ea939b293dda792d9d6250dc76373b/configuration-client/src/main/java/com/martin/aleksandrov/configuration_management_service/client/ConfigurationClient.java)
 
-### [EV Charging Station API](https://github.com/santush87/EV-ChargingStationAPI/tree/8f2ee897d88c9b1299d6be1ec0f58679b03e3c4e)
+### [EV Charging Station API](https://github.com/santush87/EV-ChargingStationAPI)
 
 I used a MySQL spatial index to narrow the search before calculating distances. In a [10 km radius benchmark](https://github.com/santush87/EV-ChargingStationAPI/blob/8f2ee897d88c9b1299d6be1ec0f58679b03e3c4e/docs/PERFORMANCE.md) with 100,000 synthetic stations, median first-page query time fell from **410.7 ms to 16.7 ms**.
 
