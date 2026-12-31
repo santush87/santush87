@@ -20,6 +20,14 @@ A PostgreSQL transactional outbox lets the service retry publication after Kafka
 
 I used a MySQL spatial index to narrow the search before calculating distances. In a [10 km radius benchmark](https://github.com/santush87/EV-ChargingStationAPI/blob/8f2ee897d88c9b1299d6be1ec0f58679b03e3c4e/docs/PERFORMANCE.md) with 100,000 synthetic stations, median first-page query time fell from **410.7 ms to 16.7 ms**.
 
+## AI-Native Software Development
+
+I’m building [AI-Native SDLC](https://github.com/santush87/ai-native-sdlc), a local-first engineering framework for AI coding agents.
+
+It connects specifications, test-first development, implementation, automated verification and code review. It also provides explicit permission controls, conflict resolution and cross-session handoff.
+
+My current work focuses on a TypeScript CLI that brings a shared engineering workflow to Codex, Claude Code and Cursor.
+
 ## Open source contributions
 
 I contribute to [OrillaCart](https://github.com/plamenbotev/orillacart), a WordPress e-commerce plugin.
@@ -35,7 +43,3 @@ I use Spring Boot for the APIs and React Native with Expo for the mobile apps.
 
 - **Futboria** helps fans follow fixtures and compare teams using head-to-head results and match outcome probabilities.
 - **Doctoro** helps patients book appointments by matching visit duration to doctors’ schedules and existing bookings.
-
-## AI-assisted development
-
-I build coding agents and use Codex, Claude Code and Cursor in my day-to-day work. I also use SpecFlow. I’m developing my own AI-assisted SDLC that connects specifications, implementation, automated testing and code review.
